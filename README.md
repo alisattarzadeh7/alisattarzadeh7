@@ -13,6 +13,12 @@ I started in full stack engineering, building trading and wallet features. These
 > **Can a team release this change and roll it back on its own?**<br>
 > **How much work does it add to a traveler’s phone?**
 
+## GitLab contributions
+
+[![My GitLab contribution calendar showing daily activity from December to December](./assets/gitlab-contributions.png)](./assets/gitlab-contributions.png)
+
+<sub>A snapshot of my activity in a private company repository, including issues, merge requests, pushes and comments.</sub>
+
 ## Selected engineering work
 
 ### 🧩 Microfrontend architecture
