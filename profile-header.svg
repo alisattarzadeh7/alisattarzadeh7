@@ -1,62 +1,162 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 288" width="1100" height="288" role="img" aria-labelledby="name">
-  <title id="name">Ali Sattarzadeh — Frontend Engineering Lead</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 324" width="1100" height="324" role="img" aria-labelledby="name art">
+  <title id="name">Ali Sattarzadeh · Lead Frontend Engineer</title>
+  <desc id="art">Six micro-apps sit above a shared frontend platform.</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .tile { animation: lift 2.2s cubic-bezier(.45, 0, .32, 1) both }
+      .second { animation-delay: .18s }
+      .third { animation-delay: .36s }
+      .fourth { animation-delay: .54s }
+      .fifth { animation-delay: .72s }
+      .sixth { animation-delay: .9s }
+      .signal { animation: pulse 2.25s ease-in-out 2 }
+    }
+    @keyframes lift {
+      0% { transform: translateY(20px) }
+      55% { transform: translateY(-7px) }
+      100% { transform: translateY(0) }
+    }
+    @keyframes pulse {
+      0% { stroke-dashoffset: 0 }
+      100% { stroke-dashoffset: -300 }
+    }
+    @media (prefers-color-scheme: light) {
+      #ink stop { stop-color: #fdfdfb }
+      #grid path { stroke: #5b4d45 }
+      #aura stop:first-child { stop-opacity: .21 }
+      #person, #logo path { fill: #161616 }
+      #person tspan, #logo circle { fill: #f45b16 }
+      #role { fill: #44413e }
+      #shadow { opacity: .14 }
+      .signal { stroke: #f45b16 }
+    }
+  </style>
   <defs>
-    <linearGradient id="paper" x2="1" y2=".2">
-      <stop stop-color="#131518"/>
-      <stop offset="1" stop-color="#22262d"/>
+    <linearGradient id="ink" x2="1" y2=".2">
+      <stop stop-color="#161616"/>
+      <stop offset="1" stop-color="#232221"/>
     </linearGradient>
-    <linearGradient id="edge">
-      <stop stop-color="#31363f"/>
-      <stop offset=".52" stop-color="#171a20"/>
-      <stop offset="1" stop-color="#424953"/>
-    </linearGradient>
-    <linearGradient id="surface" x2="1" y2="1">
-      <stop stop-color="#545d69"/>
-      <stop offset="1" stop-color="#202329"/>
-    </linearGradient>
-    <linearGradient id="orange" x2=".8" y2="1">
-      <stop stop-color="#ffac70"/>
-      <stop offset=".6" stop-color="#ff6d2b"/>
-      <stop offset="1" stop-color="#ec4707"/>
-    </linearGradient>
-    <pattern id="grid" width="84" height="42" patternUnits="userSpaceOnUse">
-      <path d="M0 0 84 42M84 0 0 42" stroke="#adb9cc" opacity=".14" fill="none"/>
+    <radialGradient id="aura">
+      <stop stop-color="#ff823f" stop-opacity=".33"/>
+      <stop offset="1" stop-color="#f45b16" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="72" height="36" patternUnits="userSpaceOnUse">
+      <path d="M0 0 72 36M72 0 0 36" stroke="#e6d2bf" opacity=".13" fill="none"/>
     </pattern>
-    <clipPath id="frame"><rect width="1100" height="288" rx="22"/></clipPath>
-    <path id="layer" d="M-125 -5 -11 -62Q0 -67 11 -62L125 -5Q135 0 125 5L11 62Q0 67 -11 62L-125 5Q-135 0 -125 -5Z"/>
-    <g id="plate">
-      <use xlink:href="#layer" y="9" fill="url(#edge)" stroke="#737c89"/>
-      <use xlink:href="#layer" fill="url(#surface)" stroke="#9299a4"/>
-      <use xlink:href="#layer" transform="scale(.86)" stroke="#89929f" stroke-dasharray="5 6" fill="none"/>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".52" stop-color="white"/>
+    </linearGradient>
+    <mask id="mesh">
+      <rect x="440" width="660" height="324" fill="url(#fade)"/>
+    </mask>
+    <linearGradient id="edge">
+      <stop stop-color="#5e5b59"/>
+      <stop offset=".49" stop-color="#181717"/>
+      <stop offset=".52" stop-color="#484747"/>
+      <stop offset="1" stop-color="#171614"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#fdfdfb"/>
+      <stop offset=".6" stop-color="#bdbab7"/>
+      <stop offset="1" stop-color="#716f6d"/>
+    </linearGradient>
+    <linearGradient id="carbon" x2="1" y2=".6">
+      <stop stop-color="#4a4948"/>
+      <stop offset="1" stop-color="#161616"/>
+    </linearGradient>
+    <linearGradient id="orange" x2="1" y2="1">
+      <stop stop-color="#ffaf76"/>
+      <stop offset="1" stop-color="#f45b16"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1100" height="324" rx="26"/></clipPath>
+    <path id="slab" d="M-168 -6 -12 -84Q0 -90 12 -84L168 -6Q180 0 168 6L12 84Q0 90 -12 84L-168 6Q-180 0 -168 -6Z"/>
+    <path id="traces" d="M-244 -96 -176 -62V-40L-89 3M-255 -16 -184 20V36L-131 62M-244 57 -167 95 -135 79M-96 144 -34 113V72M64 135 158 88V60L274 2M103 -53 153 -78V-103L197 -125M159 -27 210 -53V-73L264 -100"/>
+    <g id="socket">
+      <circle r="7" fill="#161616" stroke="#ff823f"/>
+      <circle r="3" fill="#ff823f"/>
+    </g>
+    <path id="chip" d="M9 -19.5 -59 14.5Q-64 17 -59 19.5L-19 39.5Q-14 42 -9 39.5L59 5.5Q64 3 59 .5L19 -19.5Q14 -22 9 -19.5Z"/>
+    <path id="rim" d="M-61.5 17V25Q-61.5 26.25 -59 27.5L-19 47.5Q-14 50 -9 47.5L59 13.5Q61.5 12.25 61.5 11V3L-14 37Z"/>
+    <g id="unit" transform="scale(.92)">
+      <use xlink:href="#rim" fill="url(#edge)" stroke="#9c9490"/>
+      <use xlink:href="#chip" fill="url(#carbon)" stroke="#fdfdfb" stroke-width="1.5"/>
     </g>
   </defs>
   <g clip-path="url(#frame)">
-    <rect width="1100" height="288" fill="url(#paper)"/>
-    <path d="M550 0H1100V288H610L800 193 602 94 768 11Z" fill="url(#grid)"/>
-    <g transform="translate(890 143)">
-      <g fill="none" stroke="#8892a4" opacity=".6">
-        <path d="M-272 20 -110 101M-230 -72 -150 -32M61 94 245 2M90 -84 213 -23"/>
-        <path d="M-124 -52v113M124 -52v113M0 -139v277" stroke-dasharray="4 5"/>
-        <use xlink:href="#layer" y="81" stroke-dasharray="3 5"/>
+    <rect width="1100" height="324" fill="url(#ink)"/>
+    <ellipse cx="858" cy="162" rx="366" ry="262" fill="url(#aura)"/>
+    <rect x="440" width="660" height="324" fill="url(#grid)" mask="url(#mesh)"/>
+    <g transform="translate(858 155)">
+      <g fill="none">
+        <use xlink:href="#traces" stroke="#c3b4ac" opacity=".7"/>
+        <use xlink:href="#traces" class="signal" stroke="#ff823f" stroke-dasharray="28 272" stroke-width="2"/>
       </g>
-      <use xlink:href="#plate" y="54"/>
-      <use xlink:href="#plate"/>
-      <use xlink:href="#layer" y="-46" fill="#aa360b" stroke="#ff6421"/>
-      <use xlink:href="#layer" y="-55" fill="url(#orange)" stroke="#ffbc91" stroke-width="1.5"/>
-      <g transform="matrix(1 .5 -1 .5 0 -55)" fill="none" stroke="#37180c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M-24 -17 -41 0 -24 17M24 -17 41 0 24 17M8 -24 -8 24"/>
-      </g>
-      <g fill="#ff8045">
-        <circle cx="-230" cy="-72" r="4"/><circle cx="-272" cy="20" r="4"/><circle cx="61" cy="94" r="4"/>
+      <use xlink:href="#socket" x="-244" y="-96"/>
+      <use xlink:href="#socket" x="-255" y="-16"/>
+      <use xlink:href="#socket" x="-244" y="57"/>
+      <use xlink:href="#socket" x="-96" y="144"/>
+      <use xlink:href="#socket" x="64" y="135"/>
+      <use xlink:href="#socket" x="197" y="-125"/>
+      <use id="shadow" xlink:href="#slab" y="70" fill="#161616" opacity=".55"/>
+      <use xlink:href="#slab" y="54" fill="url(#edge)" stroke="#b4b0ab"/>
+      <use xlink:href="#slab" y="42" fill="#252525" stroke="#ff823f" stroke-width="2"/>
+      <use xlink:href="#slab" y="43" transform="scale(.92)" fill="none" stroke="#ddd8d4" stroke-dasharray="3 5"/>
+      <use xlink:href="#slab" y="12" fill="url(#edge)" stroke="#e8e6e5"/>
+      <use xlink:href="#slab" fill="url(#glass)" stroke="#ffffff" stroke-width="1.5"/>
+      <path d="M-142 -7 -17 -70M-128 -7 -3 -70M-60 9 35 -39M-48 16 47 -32M17 59 142 -4M29 66 154 3" fill="none" stroke="#fdfdfb" opacity=".65"/>
+      <path d="M-147 -41V-1M147 -41V-1M10 23V87" stroke="#ffffff" stroke-dasharray="3 4"/>
+      <!-- Six independently animated micro-apps, ordered back to front. -->
+      <g transform="translate(0 -61)" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="3.5">
+        <g transform="translate(-14 -41)">
+          <g class="tile">
+            <use xlink:href="#unit" stroke-width="1"/>
+            <path transform="matrix(1 .5 -1 .5 0 10)" d="M-13 -13H13V13H-13ZM-13 -4H13M-4 -4V13"/>
+          </g>
+        </g>
+        <g transform="translate(42 -13)">
+          <g class="tile second">
+            <use xlink:href="#unit" stroke-width="1"/>
+            <path transform="matrix(1 .5 -1 .5 0 10)" d="M-14 11V-2M-5 11V-12M4 11V2M13 11V-8"/>
+          </g>
+        </g>
+        <g transform="translate(-98 1)">
+          <g class="tile third">
+            <use xlink:href="#unit" stroke-width="1"/>
+            <g transform="matrix(1 .5 -1 .5 0 10)">
+              <circle cx="-3" cy="-3" r="11"/><path d="M5 5 14 14"/>
+            </g>
+          </g>
+        </g>
+        <g transform="translate(98 15)">
+          <g class="tile fourth">
+            <use xlink:href="#unit" stroke-width="1"/>
+            <path transform="matrix(1 .5 -1 .5 0 10)" d="M-12 -10H12M-12 0H12M-12 10H3"/>
+          </g>
+        </g>
+        <g transform="translate(-42 29)">
+          <g class="tile fifth">
+            <use xlink:href="#rim" transform="scale(.92)" fill="#ac3506" stroke="#ff823f" stroke-width="1"/>
+            <use xlink:href="#chip" transform="scale(.92)" fill="url(#orange)" stroke="#ffcc9d" stroke-width="1.5"/>
+            <path transform="matrix(1 .5 -1 .5 0 10)" d="M-10 -7 -17 0 -10 7M10 -7 17 0 10 7M4 -13 -4 13" stroke="#161616"/>
+          </g>
+        </g>
+        <g transform="translate(14 57)">
+          <g class="tile sixth">
+            <use xlink:href="#unit" stroke-width="1"/>
+            <path transform="matrix(1 .5 -1 .5 0 10)" d="M-14 0H-8L-3 -12 4 12 9 0H15"/>
+          </g>
+        </g>
       </g>
     </g>
-    <g transform="translate(58 46)">
-      <path fill="#fff" d="M0 33 15 3h7L7.5 33zm12 0L24 8l12 25h-8l-4-10-4.5 10z"/>
-      <circle fill="#ff6d2b" cx="37" cy="7" r="4"/>
+    <g id="logo" transform="translate(59 57)">
+      <path fill="#fdfdfb" d="M0 33 15 3h7L7.5 33zm12 0L24 8l12 25h-8l-4-10-4.5 10z"/>
+      <circle fill="#ff823f" cx="37" cy="7" r="4"/>
     </g>
     <g font-family="Inter, 'Segoe UI', Arial, sans-serif">
-      <text x="54" y="166" fill="#fafafa" font-size="76" font-weight="700" letter-spacing="-3.6">Ali Sattarzadeh<tspan fill="#ff7539">.</tspan></text>
-      <text x="58" y="225" fill="#d5d9e0" font-size="34" font-weight="500" letter-spacing="-1">Frontend Engineering Lead</text>
+      <text id="person" x="54" y="185" fill="#fdfdfb" font-size="76" font-weight="700" letter-spacing="-3.6">Ali Sattarzadeh<tspan fill="#ff823f">.</tspan></text>
+      <text id="role" x="58" y="246" fill="#e6e4e3" font-size="36" font-weight="500" letter-spacing="-1">Lead Frontend Engineer</text>
     </g>
   </g>
+  <rect x="1" y="1" width="1098" height="322" rx="25" stroke="#898989" stroke-opacity=".32" stroke-width="2" fill="none"/>
 </svg>

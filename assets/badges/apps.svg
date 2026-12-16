@@ -1,6 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="122" height="34" viewBox="0 0 122 34" role="img" aria-label="6 Micro-apps" font-family="Arial, Helvetica, sans-serif">
-  <title>6 Micro-apps</title>
-  <rect x=".5" y=".5" width="121" height="33" rx="7" fill="#1B1F25" stroke="#424751"/>
-  <text x="21" y="22.5" text-anchor="middle" fill="#FF915A" font-size="16" font-weight="bold">6</text>
-  <text x="40" y="21" fill="#F8FAFC" font-size="12" font-weight="bold">Micro-apps</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="132" height="62" viewBox="0 0 132 62" role="img" aria-label="6 independently deployable micro-apps" font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+  <title>6 independently deployable micro-apps</title>
+  <style>
+    @media (prefers-color-scheme: light) {
+      rect { fill: #fdfdfb; stroke: #d9d5d1 }
+      .value { fill: #ac3805 }
+      .key { fill: #161616 }
+    }
+  </style>
+  <rect x=".5" y=".5" width="131" height="61" rx="9" fill="#161616" stroke="#555"/>
+  <text class="value" x="66" y="28" fill="#ff823f" font-size="23" font-weight="bold">6</text>
+  <text class="key" x="66" y="48" fill="#fdfdfb" font-size="11.5">Independent apps</text>
 </svg>

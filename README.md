@@ -1,112 +1,87 @@
-# ![Ali Sattarzadeh — Frontend Engineering Lead](./profile-header.svg)
+# ![Ali Sattarzadeh · Lead Frontend Engineer](./profile-header.svg)
 
-[![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/ali-sattarzadeh-3078151a1) [![Email](./assets/badges/gmail.svg)](mailto:alisattarzadeh71@gmail.com) [![Repositories](./assets/badges/github.svg)](https://github.com/alisattarzadeh7?tab=repositories)
+[![Portfolio](./assets/badges/portfolio.svg)](https://my-personal-portfolio-theta-lime.vercel.app/) [![LinkedIn](./assets/badges/linkedin.svg)](https://www.linkedin.com/in/ali-sattarzadeh-3078151a1) [![Email](./assets/badges/gmail.svg)](mailto:alisattarzadeh71@gmail.com)
 
-## Hi, I’m Ali 👋
+**Frontend architecture · System design · Growth engineering · Web performance**
 
-I’m a **Lead Frontend Engineer at Alibaba Travels**, based in Mashhad, Iran. I build travel search and booking interfaces with **React and TypeScript**. I also lead frontend architecture, mentor engineers and build tools that help teams ship independently.
+I’m Ali, a **Lead Frontend Engineer at Alibaba Travels** with 8+ years in software engineering. I lead frontend strategy across **5 product teams**, mentor **20+ engineers** and write React and TypeScript for the platform behind travel search and booking.
 
-![8+ years in software](./assets/badges/experience.svg) ![5 teams supported](./assets/badges/teams.svg) ![20+ engineers mentored](./assets/badges/mentoring.svg) ![6 micro-apps](./assets/badges/apps.svg)
+Mashhad, Iran · Open to international roles and relocation · [Résumé (PDF)](https://my-personal-portfolio-theta-lime.vercel.app/ali-sattarzadeh-cv.pdf)
 
-I started in full stack engineering, building trading and wallet features. These days, two questions guide my frontend work.
+[![6 independently deployable apps](./assets/badges/apps.svg)](https://my-personal-portfolio-theta-lime.vercel.app/work/microfrontend-architecture/) [![40+ A/B experiments](./assets/badges/experiments.svg)](https://my-personal-portfolio-theta-lime.vercel.app/work/experimentation/) [![Homepage experiments contributed to a 2 percentage point increase in conversion](./assets/badges/conversion.svg)](https://my-personal-portfolio-theta-lime.vercel.app/work/experimentation/) [![78% lower mobile p75 INP on one production landing page](./assets/badges/responsiveness.svg)](https://my-personal-portfolio-theta-lime.vercel.app/work/web-performance/)
 
-> **Can a team release this change and roll it back on its own?**<br>
-> **How much work does it add to a traveler’s phone?**
+## Frontend architecture and system design
 
-## GitLab contributions
+I designed and led the migration from a frontend monolith to **six independently deployable micro-apps**. Five teams can now release changes on their own schedules. The [Astro and Fastify platform](https://my-personal-portfolio-theta-lime.vercel.app/work/microfrontend-architecture/) I built composes pages on the server and handles shared authentication, analytics and feature flags.
 
-[![My GitLab contribution calendar showing daily activity from December to December](./assets/gitlab-contributions.png)](./assets/gitlab-contributions.png)
+**Can a team roll back its app while the rest of the platform stays on the latest release?** That’s how I test whether two parts of a system can really ship independently.
 
-<sub>A snapshot of my activity in a private company repository, including issues, merge requests, pushes and comments.</sub>
+I also built the [React design system](https://my-personal-portfolio-theta-lime.vercel.app/work/design-system/) from scratch. All five teams adopted its accessible components. They can share a keyboard navigation fix in a date picker and still own the booking flows that use it.
 
-## Selected engineering work
+## Growth and experimentation
 
-### 🧩 Microfrontend architecture
+Our conversion rate rose by **2 percentage points**, with homepage experiments contributing to that increase. I worked with product teams to define hypotheses, choose success metrics and analyze the results.
 
-I led the migration from a monolithic frontend to **six independently deployable micro-applications**. We used Astro and Fastify for server-side rendering, React and TypeScript for the applications, and shared packages for common frontend code.
+I designed and built the [self-hosted GrowthBook platform](https://my-personal-portfolio-theta-lime.vercel.app/work/experimentation/) that all five teams adopted. It supports **40+ A/B experiments** and **20+ active feature flags**, including audience targeting and progressive rollouts. I synchronized server and browser evaluation across all six apps so travelers see the same variant when React takes over.
 
-I think about ownership in terms of what changes together. A team should be able to release a new booking flow on its own. If five teams use the same date picker, a keyboard navigation fix belongs in the shared component.
+## Web performance
 
-### ⚡ Mobile web performance
+I led [Core Web Vitals improvements](https://my-personal-portfolio-theta-lime.vercel.app/work/web-performance/) on the homepage and landing pages. I worked on image delivery, code splitting and React hydration to get the search form on screen sooner and keep the browser ready for the first tap.
 
-A search form can appear quickly and still feel slow when someone taps it. I led work on JavaScript delivery, code splitting, hydration, image loading and long tasks. Here’s how the three Core Web Vitals changed on one production landing page.
+These measurements compare mobile performance at the 75th percentile on **one production landing page**.
 
 | Metric | Before → After | Drop |
 | :--- | ---: | ---: |
-| LCP | 4,587 ms → **1,501 ms** | 67% |
-| INP | 822 ms → **178 ms** | 78% |
+| LCP | 4.6 s → **1.5 s** | 67% |
+| INP | 822 ms → **180 ms** | 78% |
 | CLS | 0.33 → **0.00** | 100% |
 
-<sub>Chrome on phones · 75th percentile · June 14–July 11 vs. November 8–December 5, 2026</sub>
+<sub>Chrome on phones · June 14–July 11 and November 8–December 5, 2026</sub>
 
-### 🎨 A design system shared by five teams
+## More engineering work
 
-I designed and built a React component library with TypeScript, HeroUI, Tailwind CSS and CSS variables. I used Storybook to document component states and examples. My focus was on making accessible interactions easy to reuse while giving product teams room to compose their own interfaces.
+**[AI engineering knowledge platform](https://my-personal-portfolio-theta-lime.vercel.app/work/ai-developer-platform/)**<br>
+I built a retrieval-augmented generation (RAG) system for **50+ technical staff**. It helps coding assistants find relevant engineering guides and repository context using Python, FastEmbed, Qdrant, FastAPI and MCP.
 
-### 🔎 Developer tools and AI
-
-I built a knowledge platform that helps coding assistants retrieve engineering documentation and repository context. **FastEmbed** turns text into embeddings, **Qdrant** supports semantic search, and **FastAPI** and **MCP** connect retrieval to the developer’s workflow.
-
-I’m particularly interested in the gap between the words an engineer uses to ask a question and the terminology in the documentation. Someone asking why a button ignores the first tap may need a guide to React hydration.
-
-## Tools I work with
-
-**Frontend and server rendering**
-
-![TypeScript](./assets/badges/typescript.svg) ![React](./assets/badges/react.svg) ![Next.js](./assets/badges/nextdotjs.svg) ![Astro](./assets/badges/astro.svg) ![Vue.js](./assets/badges/vuedotjs.svg) ![Nuxt](./assets/badges/nuxt.svg)
-
-**Design systems, motion and visualization**
-
-![Tailwind CSS](./assets/badges/tailwindcss.svg) ![Storybook](./assets/badges/storybook.svg) ![Framer Motion](./assets/badges/framer.svg) ![ECharts](./assets/badges/apacheecharts.svg)
-
-**Backend and developer tools**
-
-![Node.js](./assets/badges/nodedotjs.svg) ![Fastify](./assets/badges/fastify.svg) ![Python](./assets/badges/python.svg) ![FastAPI](./assets/badges/fastapi.svg) ![Laravel](./assets/badges/laravel.svg)
-
-**Testing and delivery**
-
-![Vitest](./assets/badges/vitest.svg) ![Cypress](./assets/badges/cypress.svg) ![GitLab CI/CD](./assets/badges/gitlab.svg) ![Docker](./assets/badges/docker.svg) ![Kubernetes](./assets/badges/kubernetes.svg)
-
-## More projects
+**[Offline sales management](https://my-personal-portfolio-theta-lime.vercel.app/work/offline-sales/)**<br>
+I owned the frontend architecture, UI and UX design, and development of a Vue 3 sales platform. Staff can search orders, filter real-time dashboards and process payments with role-based access.
 
 <details>
-<summary><strong>2026 · Travel discovery homepage</strong> — React 19, TanStack Start, Strapi</summary>
+<summary><strong>Travel discovery and multilingual landing pages</strong></summary>
 
-I built a server-rendered homepage that brings together product APIs and editorial content. Travelers can explore flights, trains, hotels and other accommodation from the same starting point.
-
-</details>
-
-<details>
-<summary><strong>2025 · Multilingual landing pages</strong> — Astro, React, TypeScript</summary>
-
-I built reusable page builder components so editors could assemble travel pages in a CMS. Server-side rendering put the content in the initial HTML for visitors and search engines.
-
-</details>
-
-<details>
-<summary><strong>2024 · Offline sales management</strong> — Vue 3, Pinia, TanStack Vue Query</summary>
-
-I developed interfaces for managing orders, processing payments and controlling access by role. I used Vitest and Cypress to test the application.
+I built a server-rendered homepage in React 19 and TanStack Start, combining product APIs with Strapi content for flights, hotels and trains. For multilingual landing pages, I built reusable Astro and React components so editors could assemble pages in a CMS.
 
 </details>
 
 ## Leadership and experience
 
 **Alibaba Travels** · June 2023 – Present<br>
-I joined as a Senior Frontend Developer and was promoted to Lead Frontend Engineer in October 2024. I set frontend standards across five teams, run technical interviews and work with engineers on performance reviews, promotions and individual career plans.
-
-In a design review, I like the engineer closest to the problem to walk us through a real change. We trace which teams need to coordinate, what could fail and who can undo it. That gives the engineer a concrete way to defend a decision and the rest of us a chance to spot hidden dependencies.
+I joined as a Senior Frontend Developer and was promoted to **Lead Frontend Engineer & Frontend Chapter Lead** in October 2024. I set engineering standards, oversee hiring and technical interviews, evaluate performance and make promotion decisions. I work with engineers individually on career plans.
 
 **Hotelian.com** · Senior Frontend Developer · April 2022 – April 2023<br>
-I worked on hotel search, availability, reservations and payments for travelers and agencies. I also contributed to administrative dashboards and role-based access in React, Next.js and TypeScript.
+I built hotel search, reservations and payment flows for travelers and agencies with React, Next.js and TypeScript. I also worked on booking management, reporting and access controls for administrators.
 
 **Satrex** · Senior Full Stack Developer · September 2018 – March 2022<br>
-I built trading interfaces, wallets, transaction flows and an Ionic mobile app. I worked with two other engineers on the Laravel backend architecture and relational database schema.
+Two other engineers and I designed the Laravel backend and relational database schema for a cryptocurrency exchange. I built trading and wallet workflows, interactive market charts and an Ionic mobile app with two-factor authentication.
+
+**Islamic Azad University** · Bachelor of Science in Computer Science · 2016 – 2020
+
+## Technical skills
+
+- **Platform engineering** · React, TypeScript, Next.js, Astro, Vue, Nuxt, server-side rendering and monorepos
+- **Product and performance** · GrowthBook, feature flags, A/B testing, real user monitoring and Core Web Vitals
+- **UI engineering** · Storybook, Tailwind CSS, HeroUI, CSS variables, Framer Motion and Apache ECharts
+- **Backend and infrastructure** · Node.js, Fastify, NestJS, Python, FastAPI, Laravel, Redis, Docker, Kubernetes and GitLab CI/CD
+- **Testing** · Vitest and Cypress
+
+## GitLab contributions
+
+[![GitLab activity in a private company repository from December to December](./assets/gitlab-contributions.png)](./assets/gitlab-contributions.png)
+
+<sub>Issues, merge requests, pushes and comments in a private company repository.</sub>
 
 ## Let’s connect
 
-I’m open to **international frontend engineering and leadership roles**, including relocation. If you’re working on frontend architecture, web performance or developer tooling, I’d love to hear what your team is building.
+I’m interested in international roles in **frontend leadership and platform engineering**.
 
-[LinkedIn](https://www.linkedin.com/in/ali-sattarzadeh-3078151a1) · [alisattarzadeh71@gmail.com](mailto:alisattarzadeh71@gmail.com)
-
-<sub>Technology icons by [Simple Icons](https://simpleicons.org/).</sub>
+[Portfolio](https://my-personal-portfolio-theta-lime.vercel.app/) · [Repositories](https://github.com/alisattarzadeh7?tab=repositories) · [LinkedIn](https://www.linkedin.com/in/ali-sattarzadeh-3078151a1) · [alisattarzadeh71@gmail.com](mailto:alisattarzadeh71@gmail.com)

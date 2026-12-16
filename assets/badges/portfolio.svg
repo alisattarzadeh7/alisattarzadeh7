@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="30" viewBox="0 0 90 30" role="img" aria-label="Portfolio">
+  <title>Portfolio</title>
+  <rect width="90" height="30" rx="7" fill="#ff823f"/>
+  <g transform="translate(7 7) scale(.45)">
+    <path fill="#161616" d="M0 33 15 3h7L7.5 33zm12 0L24 8l12 25h-8l-4-10-4.5 10z"/>
+    <circle fill="#161616" cx="37" cy="7" r="4"/>
+  </g>
+  <text x="29" y="19.6" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#161616">Portfolio</text>
+</svg>
